@@ -38,8 +38,9 @@ func run_tests(input []byte) {
 			}
 			got := solve1(lines)
 			if got != want {
-				fmt.Printf("Test failed for input\n%v\n...expected %d, got %d\n", strings.Join(lines, "\n"), want, got)
+				fmt.Printf("Test failed for input\n%v\n--- expected %d, got %d\n", strings.Join(lines, "\n"), want, got)
 			}
+			lines = nil
 		}
 		lines = append(lines, line)
 	}
